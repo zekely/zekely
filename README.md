@@ -10,4 +10,4 @@ Outside of tech, I am working on a psychological thriller novel, exploring algor
 
 ## Let's connect
 
-- GitHub: https://github.com/zekely
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zekely)
